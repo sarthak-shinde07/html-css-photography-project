@@ -9,7 +9,8 @@ Check out the live site hosted on GitHub Pages:
 
 ## Screenshot
 
-![Project Screenshot](./Screenshot1.png)(./Screenshot2.png)
+![Project Screenshot](./Screenshot1.png)
+![Project Screenshot](./Screenshot2.png)
 
 ## Tech Stack
 
