@@ -9,8 +9,7 @@ Check out the live site hosted on GitHub Pages:
 
 ## Screenshot
 
-![Project Screenshot](./scree)
-*(Replace `./photo.jpg` with a screenshot of your rendered webpage once you upload one, e.g., `./screenshot.png`.)*
+![Project Screenshot](./Screenshot1.png)(./Screenshot2.png)
 
 ## Tech Stack
 
